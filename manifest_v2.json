@@ -5,9 +5,10 @@
     "name": "奶龙计算器",
     "description": "苹果手表风格的腕上计算器，大按钮好点按，支持加减乘除、正负号与百分比，完全离线。",
     "preview": [
-      "media/calc-preview.png",
-      "media/calc-preview2.png",
-      "media/calc-preview3.png"
+      "media/1.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png"
     ],
     "icon": "media/icon.png",
     "cover": "media/cover.png",
