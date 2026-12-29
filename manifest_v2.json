@@ -2,16 +2,16 @@
   "item": {
     "id": "io.github.fovikhao2010.calc",
     "restype": "quick_app",
-    "name": "奶龙计算器",
-    "description": "苹果手表风格的腕上计算器，大按钮好点按，支持加减乘除、正负号与百分比，完全离线。",
+    "name": "星芽计算器",
+    "description": "星芽计算器——腕上大按钮，一算就准。苹果手表风格的大圆键设计，支持加减乘除、正负号与百分比，抬腕就能算，完全离线不用联网。星芽小精灵形象为作者原创。",
     "preview": [
-      "media/calcp1.png",
-      "media/calcp3.png",
-      "media/calcp2.png",
-      "media/calc-ip.png"
+      "media/preview1.png",
+      "media/preview2.png",
+      "media/preview3.png",
+      "media/preview-ip.png"
     ],
-    "icon": "media/icon.png",
-    "cover": "media/cover-v3.png",
+    "icon": "media/icon.webp",
+    "cover": "media/cover-xingya.png",
     "author": [
       {
         "name": "z6wnhnr27s",
@@ -22,9 +22,15 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.1",
-      "file_name": "downloads/calc.rpk",
-      "versionCode": 2
+      "version": "1.1.0",
+      "file_name": "downloads/xingya-calc-v1.1.0.rpk",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "品牌更名为星芽计算器，图标与界面形象换为原创星芽小精灵，功能不变。"
+        }
+      ]
     }
   },
   "ext": {}
